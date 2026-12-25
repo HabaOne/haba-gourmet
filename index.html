@@ -107,7 +107,7 @@ function split(h){var out=[];h.querySelectorAll('.ln').forEach(function(l){var w
 var IN={opacity:0,filter:'blur(6px)',y:'0.2em'},TO={opacity:1,filter:'blur(0px)',y:0,duration:.55,stagger:.032,ease:'power2.out',clearProps:'filter'};
 var t=gsap.timeline({delay:.25});t.from('.mk',{opacity:0,scale:.82,duration:1.4,ease:'power3.out'});
 split(document.querySelector('h1')).forEach(function(g,i){t.fromTo(g,IN,TO,i?'>+.35':'-=.7')});
-t.from('#hero .fade',{opacity:0,y:18,filter:'blur(8px)',duration:.7,stagger:.14,ease:'power2.out',clearProps:'filter'},'>-.1');
+t.from('#hero .fade',{opacity:0,y:18,filter:'blur(8px)',duration:.7,stagger:.12,ease:'power2.out',clearProps:'filter'},1.5);
 t.add(function(){gsap.to('.mk',{yPercent:-24,scale:1.18,opacity:.25,ease:'none',immediateRender:false,scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}})});
 document.querySelectorAll('h2').forEach(function(h){var tl=gsap.timeline({scrollTrigger:{trigger:h,start:'top 84%'}});split(h).forEach(function(g,i){tl.fromTo(g,IN,TO,i?'>+.2':0)})});
 gsap.utils.toArray('.rise').forEach(function(e){gsap.from(e,{opacity:0,y:30,filter:'blur(10px)',duration:.9,ease:'power2.out',clearProps:'filter',scrollTrigger:{trigger:e,start:'top 92%'}})});
